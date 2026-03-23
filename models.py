@@ -12,4 +12,7 @@ class User(Base):
     first_name = Column(String)
     last_name = Column(String)
     who_else = Column(TEXT, default="")
-    phone_else = Column(TEXT, default="")
+    amount = Column(Integer, default=0)
+    pets = Column(TEXT, default="")
+    roduchi = Column(TEXT, default="")
+    h_number = Column(Integer, default=0)
